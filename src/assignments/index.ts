@@ -10,6 +10,7 @@ import { AiTechnologyTrendsExplorer as Week08AiTechnologyTrendsExplorer } from '
 import { CdcDiabetesExplorer } from './week-10/cdcDiabetesExplorer';
 import { AiTechnologyTrendsExplorer as Week11AiTechnologyTrendsExplorer } from './week-11/AiTechnologyTrendsExplorer';
 import { HousingMarketExplorer } from './week-12/HousingMarketExplorer';
+import { AiTechnologyTrendsExplorer as Week13AiTechnologyTrendsExplorer } from './week-13/AiTechnologyTrendsExplorer';
 
 // Each assignment supplies a URL identifier, sidebar label, and React entry component.
 export interface Assignment {
@@ -74,6 +75,11 @@ export const assignments: Assignment[] = [
     id: 'week-12',
     name: 'Week-12 Housing Market',
     component: HousingMarketExplorer,
+  },
+  {
+    id: 'week-13',
+    name: 'Week-13 Final Project Continued',
+    component: Week13AiTechnologyTrendsExplorer,
   },
 ];
 
