@@ -16,6 +16,8 @@ My first exploration considered healthcare costs, social media bots, AI and tech
 
 The first idea was broad: it included research, investment, adoption, and workforce measures across many possible sources. The revised vision made the design more task-centered. Instead of choosing charts first, I identified what a user should be able to do: find trends, compare groups, filter a subset, and move from an overview to details. That shift also exposed a scope problem: combining many datasets would require compatible years, geographies, categories, and definitions. I therefore prioritized a coherent working dataset and a smaller set of coordinated views.
 
+The wireframe below shows the proposed dashboard layout, followed by the intended user journey from an overview to insights.
+
 ![Revised north-star dashboard wireframe](docs/images/AI_Tech_Trends_Wireframe.png)
 
 *The revised wireframe brought the overview, filters, map, timeline, industry comparison, and workforce view into a common layout.*
