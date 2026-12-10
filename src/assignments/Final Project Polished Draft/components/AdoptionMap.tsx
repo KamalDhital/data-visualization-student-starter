@@ -25,11 +25,6 @@ const adoptionBands: AdoptionBand[] = [
 ];
 
 const landColors = ['#e7d9b8', '#d8c49d', '#c7d8bd', '#d5c6aa'];
-const companyCountLegend = [
-  { color: adoptionBands[0].color, label: 25 },
-  { color: adoptionBands[1].color, label: 75 },
-  { color: adoptionBands[2].color, label: 150 },
-];
 
 function getAdoptionBand(adoption: number) {
   return (
@@ -122,8 +117,7 @@ export function AdoptionMap({
   }, [projection]);
   const activeBand = adoptionBands.find((band) => band.id === activeBandId);
 
-  // Include the legend's largest value in the domain so filtering cannot make
-  // its example bubbles grow beyond the space reserved for them.
+  // Keep bubble sizes bounded when filters leave only a few companies.
   const radiusScale = scaleSqrt()
     .domain([
       0,
@@ -362,6 +356,7 @@ export function AdoptionMap({
                       x={0}
                       y={-radius - 8}
                       textAnchor="middle"
+                      pointerEvents="none"
                       className="fill-slate-900 text-[13px] font-semibold"
                     >
                       {country.country} {formatPercent(country.adoption)}
@@ -373,7 +368,7 @@ export function AdoptionMap({
           </g>
         </g>
         {activeOrHoveredCountry ? (
-          <g transform="translate(866 72)">
+          <g transform="translate(866 72)" pointerEvents="none">
             <rect width={274} height={118} rx={8} fill="#ffffff" stroke="#cbd5e1" />
             <text x={16} y={30} className="fill-slate-950 text-[18px] font-bold">
               {activeOrHoveredCountry.country}
@@ -390,7 +385,7 @@ export function AdoptionMap({
             </text>
           </g>
         ) : null}
-        <g transform="translate(50 642)" aria-label="Interactive adoption color legend">
+        <g transform={`translate(${(width - 322) / 2} 642)`} aria-label="Interactive adoption color legend">
           <text x={0} y={-24} className="fill-slate-700 text-[14px] font-bold">
             Adoption range
           </text>
@@ -424,25 +419,6 @@ export function AdoptionMap({
               </g>
             );
           })}
-        </g>
-        <g transform="translate(742 642)" aria-label="Bubble size legend">
-          <text x={0} y={-24} className="fill-slate-700 text-[14px] font-bold">
-            Company count
-          </text>
-          {companyCountLegend.map((item, index) => (
-            <g key={item.label} transform={`translate(${index * 92} 0)`}>
-              <circle
-                cx={12}
-                cy={4}
-                r={radiusScale(item.label)}
-                fill={item.color}
-                stroke="#ffffff"
-              />
-              <text x={40} y={9} className="fill-slate-600 text-[13px]">
-                {item.label}
-              </text>
-            </g>
-          ))}
         </g>
       </svg>
     </Card>
