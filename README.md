@@ -26,6 +26,8 @@ The wireframe below shows the proposed dashboard layout, followed by the intende
 
 *The user journey describes a path from the overall dashboard through a region and country to comparisons and trends.*
 
+<br>
+
 ### Building and refining the dashboard
 
 The Week 6 prototype was the first working version. It used the bundled Global AI Tool Adoption data to test whether company records and country and industry summaries could support filters, aggregation, geographic comparison, and temporal analysis. It included summary cards, year/industry/region filters, country and industry views, a timeline, workforce indicators, and an early forecasting panel.
