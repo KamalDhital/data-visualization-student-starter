@@ -68,7 +68,7 @@ Alternatively, on the [GitHub repository page](https://github.com/KamalDhital/da
 
 ## Data and implementation
 
-The working data is the Global AI Tool Adoption dataset described in the project notes as coming from Kaggle. Its bundled files are in [`public/data/global_ai_tool_adoption/`](public/data/global_ai_tool_adoption/): company-level adoption records, country AI indicators, and industry summaries. The application uses React, TypeScript, D3, and Vite; the polished project code is in [`src/assignments/Final Project Polished Draft/`](src/assignments/Final%20Project%20Polished%20Draft/).
+The working data is the Global AI Tool Adoption dataset described in the project notes as coming from Kaggle. Its bundled files are in [`public/data/global_ai_tool_adoption/`](../../../public/data/global_ai_tool_adoption/): company-level adoption records, country AI indicators, and industry summaries. The application uses React, TypeScript, D3, and Vite; the polished project code is in [`src/assignments/Final Project Polished Draft/`](./).
 
 The data describes the supplied records and their definitions; it should not automatically be interpreted as a representative measurement of all companies or countries. Comparisons depend on available records and the active filters, and the dashboard does not establish causation. The [revised project exploration](../../../docs/FINAL_PROJECT_EXPLORATION_REVISED.md) contains the broader vision, source discussion, and proposed validation plan.
 
