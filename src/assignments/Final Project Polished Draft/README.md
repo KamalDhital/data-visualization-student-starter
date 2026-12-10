@@ -18,7 +18,7 @@ The first idea was broad: it included research, investment, adoption, and workfo
 
 The wireframe below shows the proposed dashboard layout, followed by the intended user journey from an overview to insights.
 
-![Revised north-star dashboard wireframe](../../../docs/images/AI_Tech_Trends_Wireframe.png)
+<img src="../../../docs/images/AI_Tech_Trends_Wireframe.png" alt="Revised north-star dashboard wireframe" width="700">
 
 *The revised wireframe brought the overview, filters, map, timeline, industry comparison, and workforce view into a common layout.*
 
