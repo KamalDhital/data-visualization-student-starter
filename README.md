@@ -22,7 +22,7 @@ The wireframe below shows the proposed dashboard layout, followed by the intende
 
 *The revised wireframe brought the overview, filters, map, timeline, industry comparison, and workforce view into a common layout.*
 
-![Proposed user journey from overview to insights](docs/images/AI_Tech_Trends_User_Journey.png)
+<img src="docs/images/AI_Tech_Trends_User_Journey.png" alt="Proposed user journey from overview to insights" width="500">
 
 *The user journey describes a path from the overall dashboard through a region and country to comparisons and trends.*
 
@@ -62,7 +62,7 @@ npm install
 npm run dev
 ```
 
-Open the URL printed by Vite and choose **Final Project Polished Draft**. To build the application for production, run `npm run build`.
+Open the URL printed by Vite and choose the project you want to view. To build the application for production, run `npm run build`.
 
 Alternatively, on the [GitHub repository page](https://github.com/KamalDhital/data-visualization-student-starter), choose **Code → Download ZIP**, extract the archive, and open a terminal in the extracted folder before running the install and start commands above.
 
