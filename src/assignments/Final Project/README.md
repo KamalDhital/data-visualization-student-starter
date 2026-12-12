@@ -10,9 +10,9 @@ AI adoption is discussed across many industries and countries, but its patterns 
 
 ## Live Project
 
-**Hosted visualization:** [Link coming soon]
+**Hosted visualization:** https://kamaldhital.github.io/data-visualization-student-starter/?example=final-project
 
-[Watch the video walkthrough](https://youtu.be/KVC-IUfZ6Uo)
+**Demo Presentation:** [Watch the demo video Presentation](https://youtu.be/KVC-IUfZ6Uo)
 
 ## Starting with four ideas
 
@@ -28,7 +28,7 @@ The project uses the Global AI Tool Adoption dataset, identified in the project 
 
 I built the application with React, TypeScript, D3, and Vite. Shared filters and coordinated views allow readers to move from an overview to a focused selection. The [revised project exploration](../../../docs/FINAL_PROJECT_EXPLORATION_REVISED.md) describes the task analysis, source ideas, and proposed validation plan.
 
-## Building the first working version
+## Prototype creation & Building First Dashboard
 
 The revised prototype design brought the overview, filters, map, timeline, industry comparisons, and workforce indicators into a single dashboard. Its proposed user journey started with a broad overview and moved through a region and country to comparisons and trends. These images show the design vision that guided development.
 
