@@ -28,7 +28,7 @@ The project uses the Global AI Tool Adoption dataset, identified in the project 
 
 I built the application with React, TypeScript, D3, and Vite. Shared filters and coordinated views allow readers to move from an overview to a focused selection. The [revised project exploration](docs/FINAL_PROJECT_EXPLORATION_REVISED.md) describes the task analysis, source ideas, and proposed validation plan.
 
-## Prototype creation & Building First Dashboard
+## Prototype Creation & Building First Dashboard
 
 The revised prototype design brought the overview, filters, map, timeline, industry comparisons, and workforce indicators into a single dashboard. Its proposed user journey started with a broad overview and moved through a region and country to comparisons and trends. These images show the design vision that guided development.
 
@@ -40,7 +40,7 @@ The revised prototype design brought the overview, filters, map, timeline, indus
 
 *The proposed journey moves from an overview to a focused investigation.*
 
-The [Week 6 prototype](src/assignments/week-06/) turned that direction into a working dashboard using the Global AI Tool Adoption dataset. It brought together company-level records and country and industry summaries to test filters, aggregation, geographic comparisons, and changes over time. The prototype included summary cards; year, industry, and region filters; country and industry views; a timeline; workforce indicators; and an early forecast panel.
+The [Week 6 prototype](https://kamaldhital.github.io/data-visualization-student-starter/?example=week-6) turned that direction into a working dashboard using the Global AI Tool Adoption dataset. It brought together company-level records and country and industry summaries to test filters, aggregation, geographic comparisons, and changes over time. The prototype included summary cards; year, industry, and region filters; country and industry views; a timeline; workforce indicators; and an early forecast panel.
 
 Working with the data also helped define the project's scope. The dataset supported the core adoption workflow, while research and investment relationship views remained ideas for future work.
 
