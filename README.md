@@ -30,9 +30,19 @@ I built the application with React, TypeScript, D3, and Vite. Shared filters and
 
 ## Building the first working version
 
-The [Week 6 prototype](src/assignments/week-06/) replaced the sketch with a working dashboard using the Global AI Tool Adoption dataset. It brought together company-level records and country and industry summaries to test filters, aggregation, geographic comparisons, and changes over time. The prototype included summary cards, year, industry, and region filters, country and industry views, a timeline, workforce indicators, and an early forecast panel.
+The revised prototype design brought the overview, filters, map, timeline, industry comparisons, and workforce indicators into a single dashboard. Its proposed user journey started with a broad overview and moved through a region and country to comparisons and trends. These images show the design vision that guided development.
 
-Working with the data also helped define the boundaries of the project. The dataset could support the core adoption workflow, but it could not automatically answer every question in the original proposal. Research and investment relationship views, for example, remained ideas for future work rather than completed features.
+<img src="docs/images/AI_Tech_Trends_Wireframe.png" alt="Revised dashboard design with filters, map, timeline, and comparison views" width="700">
+
+*The revised dashboard design brings the planned views together.*
+
+<img src="docs/images/AI_Tech_Trends_User_Journey.png" alt="Proposed user journey from an overview through country selection to insights" width="500">
+
+*The proposed journey moves from an overview to a focused investigation.*
+
+The [Week 6 prototype](src/assignments/week-06/) turned that direction into a working dashboard using the Global AI Tool Adoption dataset. It brought together company-level records and country and industry summaries to test filters, aggregation, geographic comparisons, and changes over time. The prototype included summary cards; year, industry, and region filters; country and industry views; a timeline; workforce indicators; and an early forecast panel.
+
+Working with the data also helped define the project's scope. The dataset supported the core adoption workflow, while research and investment relationship views remained ideas for future work.
 
 ## Refining the interactions
 
