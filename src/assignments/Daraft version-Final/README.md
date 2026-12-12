@@ -6,33 +6,31 @@ AI adoption is changing across industries and countries, but the information nee
 
 The project asks questions such as: Which industries have higher AI adoption? How does adoption vary geographically? How do adoption and workforce indicators change under different filters? The aim is to support exploration and comparison, not to establish that one trend causes another.
 
+## Live Project
+
+[Watch the video walkthrough](https://youtu.be/KVC-IUfZ6Uo)
+
+**Hosted visualization:** [Link coming soon]
+
 ## From idea to prototype
 
 ### Choosing a direction
 
 My first exploration considered healthcare costs, social media bots, AI and technology trends, and transportation safety. I chose AI trends because the topic supported several complementary kinds of analysis: change over time, geographic differences, industry comparisons, and quantitative indicators. The initial sketch combined a timeline, map, and comparison charts in a single dashboard.
 
-### Revising the vision
+### Choosing the data and building the dashboard
 
-The first idea was broad: it included research, investment, adoption, and workforce measures across many possible sources. The revised vision made the design more task-centered. Instead of choosing charts first, I identified what a user should be able to do: find trends, compare groups, filter a subset, and move from an overview to details. That shift also exposed a scope problem: combining many datasets would require compatible years, geographies, categories, and definitions. I therefore prioritized a coherent working dataset and a smaller set of coordinated views.
+The first idea covered AI research, investment, adoption, and workforce effects. Combining separate datasets would require compatible years, countries, industry categories, and definitions, so I narrowed the working scope around a coherent adoption dataset.
 
-The wireframe below shows the proposed dashboard layout, followed by the intended user journey from an overview to insights.
+The working data is the Global AI Tool Adoption dataset, identified in the project notes as coming from Kaggle. The bundled files include company-level adoption records and country and industry summaries, stored in [`public/data/global_ai_tool_adoption/`](../../../public/data/global_ai_tool_adoption/). These records support comparisons by year, geography, and industry, along with workforce indicators. They should not automatically be treated as representative of every company or country, and the dashboard does not establish causation.
 
-<img src="../../../docs/images/AI_Tech_Trends_Wireframe.png" alt="Revised north-star dashboard wireframe" width="700">
-
-*The revised wireframe brought the overview, filters, map, timeline, industry comparison, and workforce view into a common layout.*
-
-<img src="../../../docs/images/AI_Tech_Trends_User_Journey.png" alt="Proposed user journey from overview to insights" width="500">
-
-*The user journey describes a path from the overall dashboard through a region and country to comparisons and trends.*
-
-<br>
+The application uses React, TypeScript, D3, and Vite. Shared filters and coordinated views allow readers to move from an overview to a focused selection. The [revised project exploration](../../../docs/FINAL_PROJECT_EXPLORATION_REVISED.md) describes the task analysis, source ideas, and proposed validation plan.
 
 ### Building and refining the dashboard
 
 The Week 6 prototype was the first working version. It used the bundled Global AI Tool Adoption data to test whether company records and country and industry summaries could support filters, aggregation, geographic comparison, and temporal analysis. It included summary cards, year/industry/region filters, country and industry views, a timeline, workforce indicators, and an early forecasting panel.
 
-The prototype showed that the dataset could support the central workflow, while the revised project notes identified stronger linked interactions, clearer tooltips, and better explanation of data limitations as areas for improvement. Later iterations developed the dashboard around those priorities: country selection coordinates the other views, the timeline offers more detailed exploration, and the bar charts support hover highlighting, tooltips, and brushing. The original relationship scatterplot and some broader research-focused ideas remain future possibilities rather than completed features. The prototype visuals above are design artifacts; the project notes propose task-based user testing, but do not document a completed formal usability study.
+The prototype showed that the dataset could support the central workflow, while the revised project notes identified stronger linked interactions, clearer tooltips, and better explanation of data limitations as areas for improvement. Later iterations developed the dashboard around those priorities: country selection coordinates the other views, the timeline offers more detailed exploration, and the bar charts support hover highlighting, tooltips, and brushing. The original relationship scatterplot and some broader research-focused ideas remain future possibilities rather than completed features. The project notes propose task-based user testing, but do not document a completed formal usability study.
 
 ## Challenges and key decisions
 
@@ -45,8 +43,6 @@ The prototype showed that the dataset could support the central workflow, while 
 ## Final result
 
 The polished draft combines KPI cards, shared filters, an interactive map, a timeline, industry adoption and employment comparisons, and a forecast panel. It supports an overview-to-detail workflow: filter the dashboard, select a country, inspect the coordinated views, and hover or brush the bar charts to focus on particular industries.
-
-**Video walkthrough:** [Watch the demo presentation](https://youtu.be/KVC-IUfZ6Uo)
 
 ### Run locally
 
@@ -67,12 +63,6 @@ npm run dev
 Open the URL printed by Vite and choose the project you want to view. To build the application for production, run `npm run build`.
 
 Alternatively, on the [GitHub repository page](https://github.com/KamalDhital/data-visualization-student-starter), choose **Code → Download ZIP**, extract the archive, and open a terminal in the extracted folder before running the install and start commands above.
-
-## Data and implementation
-
-The working data is the Global AI Tool Adoption dataset described in the project notes as coming from Kaggle. Its bundled files are in [`public/data/global_ai_tool_adoption/`](../../../public/data/global_ai_tool_adoption/): company-level adoption records, country AI indicators, and industry summaries. The application uses React, TypeScript, D3, and Vite; the polished project code is in [`src/assignments/Final Project Polished Draft/`](./).
-
-The data describes the supplied records and their definitions; it should not automatically be interpreted as a representative measurement of all companies or countries. Comparisons depend on available records and the active filters, and the dashboard does not establish causation. The [revised project exploration](../../../docs/FINAL_PROJECT_EXPLORATION_REVISED.md) contains the broader vision, source discussion, and proposed validation plan.
 
 ## Next steps and takeaways
 

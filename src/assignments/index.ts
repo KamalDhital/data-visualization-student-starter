@@ -11,7 +11,8 @@ import { CdcDiabetesExplorer } from './week-10/cdcDiabetesExplorer';
 import { AiTechnologyTrendsExplorer as Week11AiTechnologyTrendsExplorer } from './week-11/AiTechnologyTrendsExplorer';
 import { HousingMarketExplorer } from './week-12/HousingMarketExplorer';
 import { AiTechnologyTrendsExplorer as Week13AiTechnologyTrendsExplorer } from './week-13/AiTechnologyTrendsExplorer';
-import { AiTechnologyTrendsExplorer as FinalProjectPolishedDraft } from './Final Project Polished Draft/AiTechnologyTrendsExplorer';
+import { AiTechnologyTrendsExplorer as FinalProjectDraft } from './Daraft version-Final/AiTechnologyTrendsExplorer';
+import { AiTechnologyTrendsExplorer as FinalProject } from './Final Project/AiTechnologyTrendsExplorer';
 
 // Each assignment supplies a URL identifier, sidebar label, and React entry component.
 export interface Assignment {
@@ -84,8 +85,13 @@ export const assignments: Assignment[] = [
   },
   {
     id: 'final-project-polished-draft',
-    name: 'Final Project Polished Draft',
-    component: FinalProjectPolishedDraft,
+    name: 'Daraft version-Final',
+    component: FinalProjectDraft,
+  },
+  {
+    id: 'final-project',
+    name: 'Final Project',
+    component: FinalProject,
   },
 ];
 
