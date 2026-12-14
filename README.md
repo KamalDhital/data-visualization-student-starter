@@ -1,8 +1,8 @@
 # AI & Technology Trends Explorer
 
-How can a reader move from a broad picture of AI adoption to a question about a particular country or industry? That question shaped the **AI & Technology Trends Explorer**, an interactive dashboard that brings geography, time, industry comparisons, and workforce indicators together in one place.
+The **AI & Technology Trends Explorer** is an interactive dashboard for exploring patterns in AI adoption across countries and industries. It brings geographic, time-based, industry, and workforce perspectives together in one place, helping readers move from a broad overview to more focused questions about the data.
 
-The project is designed for a technology analyst, student, or curious reader who wants to explore patterns rather than read a single prescribed conclusion. The dashboard uses the bundled Global AI Tool Adoption data; its comparisons describe the available records and do not establish cause and effect.
+Designed for technology analysts, students, and curious readers, the project supports exploration and comparison rather than presenting a single prescribed conclusion. It uses the bundled Global AI Tool Adoption data to show how adoption and related workforce indicators vary across the available records. These comparisons are descriptive and do not establish cause and effect.
 
 ## Motivation
 
